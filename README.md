@@ -3,11 +3,11 @@
 Small APKs that add something to [ZIXchiver](https://github.com/wahyu6070/zixchiver) and
 [zimux](https://github.com/wahyu6070/zimux). Each has a repository of its own, with its releases and its bug tracker.
 
-| Addon | What it adds | Version |
-|---|---|---|
-| [**Git**](https://github.com/zixchiver/git-zixchiver-addon) | Pull, push and commit in the folders of the file manager, also by itself. With SSH keys and tokens | 1.1 |
-| [**Markdown Viewer**](https://github.com/zixchiver/markdown-viewer-zixchiver-addon) | Shows .md files as pages, with headings, tables, pictures and code in colors | 1.0.1 |
-| [**SSH**](https://github.com/zixchiver/ssh-zixchiver-addon) | The files of your servers in the file manager, over SSH: browse, upload, download, edit, rename, delete, permissions | 1.0 |
+| Addon | What it adds | Version | Needs at least |
+|---|---|---|---|
+| [**Git**](https://github.com/zixchiver/git-zixchiver-addon) | Pull, push and commit in the folders of the file manager, also by itself. With SSH keys and tokens | 1.1 | ZIXchiver 1.9, zimux 1.4.8 |
+| [**Markdown Viewer**](https://github.com/zixchiver/markdown-viewer-zixchiver-addon) | Shows .md files as pages, with headings, tables, pictures and code in colors | 1.0.1 | ZIXchiver 1.9, zimux 1.4.8 |
+| [**SSH**](https://github.com/zixchiver/ssh-zixchiver-addon) | The files of your servers in the file manager, over SSH: browse, upload, download, edit, rename, delete, permissions | 1.0 | ZIXchiver 2.0, zimux 1.4.9 |
 
 ## Install
 
@@ -16,7 +16,7 @@ Small APKs that add something to [ZIXchiver](https://github.com/wahyu6070/zixchi
 
 Or download the APK from the releases of the addon's repository and open it.
 
-Needs **ZIXchiver 1.9** or **zimux 1.4.8**, or newer.
+The app says so if it is too old for an addon.
 
 An addon has an icon and code, but nothing to open. Once it is installed, what it adds is in the app by itself. Each addon can
 be turned off in Settings > Addons without uninstalling it. The apps only use addons that are signed with their own key.
