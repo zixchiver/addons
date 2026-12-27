@@ -5,7 +5,7 @@ Small APKs that add something to [ZIXchiver](https://github.com/wahyu6070/zixchi
 
 | Addon | What it adds | Version | Needs at least |
 |---|---|---|---|
-| [**Git**](https://github.com/zixchiver/git-zixchiver-addon) | Pull, push and commit in the folders of the file manager, also by itself. With SSH keys and tokens | 1.1 | ZIXchiver 1.9, zimux 1.4.8 |
+| [**Git**](https://github.com/zixchiver/git-zixchiver-addon) | Pull, push and commit in the folders of the file manager, also by itself. With SSH keys and tokens | 1.2 | ZIXchiver 1.9, zimux 1.4.8 |
 | [**Markdown Viewer**](https://github.com/zixchiver/markdown-viewer-zixchiver-addon) | Shows .md files as pages, with headings, tables, pictures and code in colors | 1.0.1 | ZIXchiver 1.9, zimux 1.4.8 |
 | [**SSH**](https://github.com/zixchiver/ssh-zixchiver-addon) | The files of your servers in the file manager, over SSH: browse, upload, download, edit, rename, delete, permissions | 1.0 | ZIXchiver 2.0, zimux 1.4.9 |
 
