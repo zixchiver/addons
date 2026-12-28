@@ -5,6 +5,7 @@ Small APKs that add something to [ZIXchiver](https://github.com/wahyu6070/zixchi
 
 | Addon | What it adds | Version | Needs at least |
 |---|---|---|---|
+| [**Debian**](https://github.com/zixchiver/debian-zixchiver-addon) | Debian 13 for the terminal, without root or as real root. It is turned on in Settings > Terminal. | 1.0 | ZIXchiver 2.1, zimux 1.5.0 |
 | [**eBook Reader**](https://github.com/zixchiver/ebook-reader-zixchiver-addon) | Reads EPUB and FB2 books: chapters, bookmarks, search, and it opens them where you stopped | 1.0 | ZIXchiver 2.0, zimux 1.4.9 |
 | [**Font Viewer**](https://github.com/zixchiver/font-viewer-zixchiver-addon) | Shows font files with sample text in all sizes, their characters, and what is known about them | 1.0 | ZIXchiver 1.9, zimux 1.4.8 |
 | [**Git**](https://github.com/zixchiver/git-zixchiver-addon) | Pull, push and commit in the folders of the file manager, also by itself. With SSH keys and tokens | 1.2 | ZIXchiver 1.9, zimux 1.4.8 |
